@@ -1,0 +1,101 @@
+word,meaning,sentiment
+fiti,good / nice,positive
+poa,cool / okay,positive
+noma,amazing,positive
+kali,excellent,positive
+safi,impressive,positive
+genje,very good,positive
+freshi,fresh / nice,positive
+moto,fire / amazing,positive
+deadly,very impressive,positive
+bomba,great,positive
+legit,authentic / good,positive
+sweet,enjoyable,positive
+dope,impressive,positive
+lit,exciting,positive
+slay,perform well,positive
+tight,well done,positive
+proper,really good,positive
+sharp,smart / nice,positive
+sawa,alright,positive
+big up,praise,positive
+respect,admiration,positive
+on point,perfect,positive
+top,best,positive
+classic,timeless,positive
+smooth,enjoyable,positive
+vibes,good feeling,positive
+clean,polished,positive
+epic,amazing,positive
+prime,excellent,positive
+bang,impressive,positive
+chonjo,smart,positive
+legit sana,very good,positive
+moto sana,extremely good,positive
+noma sana,extremely amazing,positive
+ovyo,terrible,negative
+mbaya,bad,negative
+trash,useless,negative
+imechoma,failed badly,negative
+boring,dull,negative
+slow,dragging,negative
+fake,unrealistic,negative
+ngori,problematic,negative
+imebant,mistake,negative
+weak,poor quality,negative
+messy,confusing,negative
+lame,unimpressive,negative
+cringe,embarrassing,negative
+flop,failure,negative
+useless,pointless,negative
+dry,not entertaining,negative
+dull,uninteresting,negative
+overhyped,disappointing,negative
+messy plot,confusing story,negative
+random,inconsistent,negative
+awkward,uncomfortable,negative
+boring sana,very boring,negative
+trash kabisa,completely bad,negative
+meh,unimpressive,negative
+corny,cheesy,negative
+basic,ordinary,negative
+drag,too slow,negative
+predictable,obvious story,negative
+weak ending,bad conclusion,negative
+wasted,poorly used,negative
+disappointing,unsatisfying,negative
+nonsense,meaningless,negative
+chaotic,confusing,negative
+rough,poorly done,negative
+mbogi,group / crew,neutral
+rada,awareness,neutral
+dem,girl,neutral
+mse,person,neutral
+buda,father / older man,neutral
+mathe,mother,neutral
+wasee,people,neutral
+mabeshte,friends,neutral
+buddie,friend,neutral
+dere,driver,neutral
+tao,town,neutral
+base,place,neutral
+job,task,neutral
+form,situation,neutral
+vibe,atmosphere,neutral
+show,event,neutral
+scene,situation,neutral
+system,arrangement,neutral
+story,narrative,neutral
+drama,conflict,neutral
+plan,arrangement,neutral
+link,connection,neutral
+idea,thought,neutral
+move,action,neutral
+level,stage,neutral
+step,action,neutral
+zone,area,neutral
+side,perspective,neutral
+angle,viewpoint,neutral
+mood,feeling,neutral
+timing,schedule,neutral
+setup,arrangement,neutral

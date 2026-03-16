@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Trained models (too large for GitHub)
+models/
+
+# Database
+data/cinescope.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyo
+.pytest_cache/
+
+# PyCharm
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
